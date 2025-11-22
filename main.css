@@ -1,0 +1,496 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+body {
+  background: #181818;
+}
+
+nav .logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px 80px;
+  margin-bottom: 100px;
+}
+.logo .uch_chiziq {
+  display: none;
+}
+nav .logo ul,
+a {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-family: monospace;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  list-style: none;
+  color: white;
+  box-shadow: 0px 4px 31px 0px #00000026;
+  margin-top: 20px;
+}
+nav .logo button {
+  padding: 10px 30px;
+  font-weight: 600;
+  font-size: 17px;
+  color: white;
+  background: transparent;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+nav .logo button:hover {
+  background: white;
+  color: #181818;
+}
+
+.hero .container h1 {
+  font-weight: 500;
+  font-size: 80px;
+  text-align: center;
+  width: 809px;
+  font-family: monospace;
+  color: white;
+  margin: auto;
+}
+.hero .container p {
+  font-weight: 400;
+  font-size: 20px;
+  width: 482px;
+  color: white;
+  text-align: center;
+  margin: auto;
+  margin-top: 50px;
+}
+.hero_btns {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  margin: 80px 0px;
+}
+.hero_btns button {
+  padding: 15px 35px;
+  font-weight: 600;
+  font-size: 17px;
+  color: white;
+  background: transparent;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.hero_btns button:hover {
+  background: #4452fe;
+  border: 1px solid #4452fe;
+  transform: scale(1.05);
+}
+.hero img {
+  width: 100%;
+  margin-top: -50px;
+}
+
+/* MAIN */
+
+.contents h2 {
+  font-weight: 400;
+  font-size: 52px;
+  color: white;
+  font-family: monospace;
+  text-align: center;
+  padding: 40px 0px;
+}
+.contents h4 {
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  width: 490px;
+  margin: auto;
+  color: white;
+  margin-bottom: 50px;
+}
+.cont_cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+.cont_box {
+  width: 450px;
+  height: 620px;
+  background: white;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.cont_box img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+.cont_box h3 {
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 20px;
+}
+.cont_box p {
+  color: #5c5c5c;
+  width: 280px;
+  font-family: monospace;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  margin: auto;
+  margin-bottom: 100px;
+}
+.cont_box button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  padding: 15px 35px;
+  font-weight: 600;
+  font-size: 17px;
+  color: white;
+  background: #4452fe;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 40px;
+}
+.cont_box button:hover {
+  background: darkblue;
+  border: 1px solid #4452fe;
+  transform: scale(1.05);
+}
+.cont_box .rasim {
+  width: 380px;
+}
+
+.gall_box1 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.gallery button {
+  padding: 10px 30px;
+  font-weight: 600;
+  font-size: 17px;
+  color: white;
+  background: transparent;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  margin: auto;
+}
+.gallery button:hover {
+  background: white;
+  color: #181818;
+}
+
+.partners {
+  background: #181818;
+  margin-top: 200px;
+}
+.partners h2 {
+  font-weight: 400;
+  font-size: 52px;
+  color: white;
+  font-family: monospace;
+  text-align: center;
+  padding: 40px 0px;
+}
+.partners h4 {
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  width: 490px;
+  margin: auto;
+  color: white;
+  margin-bottom: 50px;
+}
+.partners {
+  margin-bottom: 200px;
+}
+.part_img {
+  display: flex;
+  gap: 50px;
+  margin: auto;
+  justify-content: center;
+  margin-top: 80px;
+}
+.part_cards button {
+  padding: 10px 30px;
+  font-weight: 600;
+  font-size: 17px;
+  color: white;
+  background: transparent;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  margin: auto;
+  margin-top: 80px;
+}
+.part_cards button:hover {
+  background: white;
+  color: #181818;
+}
+.gallery h2 {
+  font-weight: 400;
+  font-size: 52px;
+  color: white;
+  font-family: monospace;
+  text-align: center;
+  padding: 40px 0px;
+  margin-top: 180px;
+}
+.gallery h4 {
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  width: 490px;
+  margin: auto;
+  color: white;
+  margin-bottom: 50px;
+}
+.gallery .gall_box1 img {
+  display: flex;
+}
+.gallery .gall_box1 img:hover {
+  transform: scale(1.01);
+}
+.gallery .gall_box1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  scale: 0.8;
+  cursor: pointer;
+  overflow: hidden;
+}
+.gallery .gall_box2 {
+  display: flex;
+  align-items: center;
+  scale: 0.8;
+  margin-top: -70px;
+  cursor: pointer;
+}
+
+.gallery .gall_box2 img:hover {
+  transform: scale(1.01);
+}
+
+footer h2 {
+  font-weight: 600;
+  font-size: 25px;
+  margin-bottom: 30px;
+  color: white;
+  font-family: monospace;
+}
+.ft_ul1 ul,
+a {
+  list-style: none;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+.ft_ul1 {
+  width: 111px;
+}
+
+.footer_ul {
+  display: flex;
+  gap: 100px;
+}
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  margin: 0px 100px;
+  margin-bottom: 100px;
+}
+.footerimg .img1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 16px;
+  color: white;
+  margin-bottom: 15px;
+}
+.footerimg .img2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 16px;
+  color: white;
+  margin-bottom: 35px;
+}
+.footerimg .img3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footerimg .img3 img {
+  cursor: pointer;
+}
+.media_imgs {
+  display: none;
+}
+.umumiy {
+  display: flex;
+  gap: 150px;
+}
+
+.cont_box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(255, 102, 102, 0.6), rgba(255, 77, 77, 0.4), rgba(204, 0, 0, 0.2));
+
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: 1s;
+  z-index: 0;
+}
+
+.cont_box:hover::before {
+  transform: scaleY(1);
+}
+
+.cont_box * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 500px) {
+  body {
+    overflow-x: hidden;
+  }
+  nav .logo ul,
+  a {
+    display: none;
+  }
+  .logo .uch_chiziq {
+    display: flex;
+    transition: all 0.3s ease-in-out;
+  }
+  .logo .uch_chiziq:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+  }
+  .logo {
+    display: flex;
+    justify-content: start;
+    scale: 0.9;
+    gap: 40px;
+  }
+  nav .logo {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+  }
+  .logo_btn {
+    display: flex;
+    gap: 10px;
+  }
+  nav .logo button {
+    padding: 20px 60px;
+    scale: 0.7;
+  }
+  .hero .container h1 {
+    font-weight: 400;
+    font-size: 52px;
+    width: 350px;
+    margin-top: 100px;
+    scale: 0.9;
+  }
+  .hero .container p {
+    font-weight: 400;
+    font-size: 20px;
+    width: 318px;
+  }
+  .hero_btns {
+    flex-direction: column;
+  }
+  .contents h2 {
+    font-weight: 400;
+    font-size: 52px;
+    margin-top: 100px;
+  }
+  .contents h4 {
+    font-weight: 400;
+    font-size: 20px;
+    width: 248px;
+  }
+  .cont_cards {
+    flex-direction: column;
+    width: 308px;
+    margin: auto;
+    scale: 0.8;
+    margin-top: -40px;
+  }
+  .gallery h2 {
+    font-weight: 400;
+    font-size: 50px;
+    margin-top: -40px;
+  }
+  .gallery h4 {
+    width: 266px;
+  }
+  .gallery .gall_box1 {
+    display: none;
+  }
+  .gallery .gall_box2 {
+    display: none;
+  }
+  .media_imgs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .partners h4 {
+    width: 260px;
+    font-weight: 400;
+    font-size: 20px;
+  }
+  .part_img {
+    flex-wrap: wrap;
+    width: 386px;
+    text-align: justify;
+  }
+  .footer_ul {
+    flex-direction: column;
+  }
+  .umumiy {
+    flex-direction: column;
+  }
+  .footerimg {
+    width: 400px;
+    margin-top: 50px;
+  }
+  .ft_ul1 ul,
+  a {
+    display: grid;
+  }
+  .ft_ul2 ul,
+  a {
+    display: grid;
+  }
+  .ft_ul3 ul,
+  a {
+    display: grid;
+  }
+}
